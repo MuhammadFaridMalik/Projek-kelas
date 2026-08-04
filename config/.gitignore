@@ -1,0 +1,12 @@
+# Composer
+/vendor/
+
+# Konfigurasi database
+/config/koneksi.php
+
+# Log
+*.log
+
+# File OS
+.DS_Store
+Thumbs.db
